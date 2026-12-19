@@ -1,5 +1,7 @@
 # Hi, I'm DED-Goit
 
+![DED: Dynamics. Efficiency. Deployment. DED-Goit, Full-Stack Developer & AI Product Builder](assets/ded-banner.svg)
+
 I'm a **Full-Stack Developer & AI Product Builder**. I build complete digital products: from the idea and architecture to implementation and a live deployment.
 
 I work with React, Next.js, TypeScript, and Node.js. I am a developer on the ReadySet.AI team, where we build the MVP of an AI-powered onboarding platform. My focus is AI-powered applications and SaaS products that solve a clear business problem.
