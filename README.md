@@ -1,62 +1,59 @@
-👋 Hello! I'm DED-Goit
-Full-Stack Developer | Data Analytics Trainee
+# Hi, I'm DED-Goit
 
-Certified Full-Stack Developer with hands-on experience in modern web technologies. I am currently expanding my expertise in Data Analytics, focusing on data processing, analytical thinking, and visualization tools.
+I'm a **Full-Stack Developer & AI Product Builder**. I build complete digital products: from the idea and architecture to implementation and a live deployment.
 
-🔧 Technical Expertise
-Core Stack
+My journey in software development started in late 2024. Since then, I have completed a Full-Stack Developer certification and built frontend and backend applications. Today I work as a developer on ReadySet.AI, where I build the MVP of an AI-powered onboarding platform, and I focus on AI-powered applications and SaaS products.
 
-JavaScript / TypeScript
+## How I Build Products
 
-React, React Router
+- **Product thinking:** I start with the user, the problem, and the value the product must deliver.
+- **Architecture:** I plan the structure of the application, its data flow, and the split between frontend and backend.
+- **Implementation:** I build the product with React, Next.js, TypeScript, and Node.js.
+- **Delivery:** I deploy working versions on Vercel so that people can use and test them.
 
-Node.js, Express
+## Tech Stack
 
-HTML5 / CSS3 / SASS
+- **Languages:** JavaScript, TypeScript, HTML5, CSS3, SASS
+- **Frontend:** React, Next.js, TanStack Query, Zustand, Framer Motion
+- **Backend:** Node.js, Express, REST APIs, MongoDB (Mongoose), Prisma
+- **Tools:** Git, GitHub, Vercel
 
-REST API integration
+## Featured Projects
 
-Git / GitHub, collaborative development workflows
+### [ReadySet.AI](https://github.com/Ded-Goit/readyset-ai)
 
-Additional Skills
+The product website for ReadySet.AI, an AI-powered onboarding platform for B2B sales teams. It presents the product concept: AI onboarding roadmaps (30/60/90 days), role-play training simulations, an internal knowledge assistant, and a mentor risk-signals dashboard. The site supports English, Ukrainian, and French.
 
-Fundamentals of Data Analytics
+The ReadySet.AI concept won 1st place at the GoIT AI Solutions Hackathon 2026, before I joined the project. I later joined the team as a developer, and I am now building the product's MVP.
 
-SQL
+- **Stack:** Next.js, React, Framer Motion
+- **Live demo:** [readyset-ai.vercel.app](https://readyset-ai.vercel.app)
 
-Data visualization
+### [Personal Assistant](https://github.com/Ded-Goit/personal-assistant)
 
-Working with data processing tools
+A daily productivity companion web application.
 
-📜 Certification
+- **Stack:** Next.js, React, TypeScript, TanStack Query
+- **Live demo:** [personal-assistant-weld.vercel.app](https://personal-assistant-weld.vercel.app)
 
-You can view my Full-Stack Developer Certificate here:
-➡️ Full-Stack Developer Certificate https://drive.google.com/file/d/10FJWgdWAXB2fOl-rACOao1r-cNjLlLoK/view?usp=sharing
+### [My Book Site](https://github.com/Ded-Goit/my-book-site)
 
-📈 Current Focus
+A website for the book *Do It Now* by Brian Tracy, which presents 21 methods to overcome procrastination and boost productivity.
 
-After completing my Full-Stack Developer certification, I am now focusing on:
+- **Stack:** Next.js, React, TypeScript
+- **Live demo:** [my-book-site-nine.vercel.app](https://my-book-site-nine.vercel.app)
 
-strengthening my data analytics skills;
+### [Astrology Website](https://github.com/Ded-Goit/astrology)
 
-working with datasets and analytical tools;
+A Ukrainian-language website for an astrologer's consultation services.
 
-improving my ability to create clear and informative data-driven insights.
+- **Stack:** Next.js, React, TypeScript, Framer Motion
+- **Live demo:** [astrology-azure-zeta.vercel.app](https://astrology-azure-zeta.vercel.app)
 
-🤝 Collaboration
+## Certification
 
-Open to professional communication and participation in projects related to web development or data analytics.
+- [Full-Stack Developer Certificate](https://drive.google.com/file/d/10FJWgdWAXB2fOl-rACOao1r-cNjLlLoK/view?usp=sharing)
 
-📫 Contact
+## Collaboration
 
-Feel free to reach out through GitHub or leave a message in one of my repositories.
-
-⚡ About Me
-
-I continuously enhance my skills and update this profile as I grow professionally.
-
-<!---
-Ded-Goit/Ded-Goit is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ded-Goit&bg_color=d1e0ff&color=302c63&line=799e4c&point=403d3d&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+I am open to collaboration on web development and AI product projects.
